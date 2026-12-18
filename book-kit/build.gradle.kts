@@ -57,7 +57,7 @@ afterEvaluate {
     publishing {
         publications {
             register<MavenPublication>("release") {
-                groupId = "dev.synthetiq"
+                groupId = "com.github.verizonkert"
                 artifactId = "book-kit"
                 version = "0.1.0"
                 from(components["release"])

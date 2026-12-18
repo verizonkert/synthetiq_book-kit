@@ -33,7 +33,7 @@ Add the dependency in your app's `build.gradle.kts`:
 
 ```kotlin
 dependencies {
-    implementation("com.github.Synthetiq-HQ:synthetiq-book-kit:0.1.0")
+    implementation("com.github.verizonkert:synthetiq-book-kit:0.1.0")
 }
 ```
 
